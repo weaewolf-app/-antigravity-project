@@ -1,0 +1,21 @@
+{
+  "name": "霧の村のミステリー (一人人狼)",
+  "short_name": "一人人狼",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "description": "論理的思考で人狼を見破るパズルゲーム",
+  "icons": [
+    {
+      "src": "/fortune_teller_icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/fortune_teller_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
